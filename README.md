@@ -1,8 +1,6 @@
 # Student Progress & Evaluation Platform
 
-A role-based web app that replaces spreadsheets/email for project supervision with a
-single evidence-linked workflow — built for a Silver Oak University department pilot
-(one semester, a few hundred students).
+Students and teachers can track projects and review submitted work in one place. Each role has its own access. The app was built for a one-semester pilot with a few hundred students in a Silver Oak University department.
 
 ## Stack
 
